@@ -1,0 +1,8 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+expense_tracker
+
+# Temporary files
+Temp.csv
