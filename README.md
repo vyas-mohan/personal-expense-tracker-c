@@ -13,7 +13,7 @@ A menu-driven command-line Personal Expense Tracker written in C using structure
 
 ### Using GCC (Windows / Linux / macOS)
 ```bash
-gcc expense_tracker.c -o expense_tracker
+gcc Expense_Tracker.c -o expense_tracker
 ./expense_tracker
 ```
 *(On Windows Command Prompt, run `expense_tracker.exe` instead of `./expense_tracker`.)*
